@@ -11,6 +11,11 @@ cask "peazip" do
   desc "Free file archiver utility"
   homepage "https://peazip.github.io/"
 
+  livecheck do
+    url :url
+    strategy :github_releases
+  end
+
   app "peazip.app"
 
   caveats <<~EOS
