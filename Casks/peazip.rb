@@ -1,8 +1,8 @@
 cask "peazip" do
   arch arm: "aarch64", intel: "x86_64"
-  version "10.6.1"
-  sha256 arm:   "ce802607c3480bcb69a898a811c307461fcea0bf9a0e963a98eb712ac78f5c7e",
-         intel: "7229a8482ee88b465d90591d19438572a8ebaee6b5a22c781ef6d7b65916d4c2"
+  version "10.9.0"
+  sha256 arm:   "f65895eda795dbcf482ba507ba98c0f40ea54849c919c59ef7a9cff19a5541dc",
+         intel: "eacf20bdf47fbd6f360cc41220916426758841054c19881dc80bc9e3c5760b60"
 
   # github.com/rogeriopradoj/homebrew-cask-peazip/ was verified as official when first introduced to the cask
   url "https://github.com/peazip/PeaZip/releases/download/#{version}/peazip-#{version}.DARWIN.#{arch}.dmg",
