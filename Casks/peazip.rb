@@ -1,12 +1,11 @@
 cask "peazip" do
   arch arm: "aarch64", intel: "x86_64"
-  version "10.9.0"
-  sha256 arm:   "f65895eda795dbcf482ba507ba98c0f40ea54849c919c59ef7a9cff19a5541dc",
-         intel: "eacf20bdf47fbd6f360cc41220916426758841054c19881dc80bc9e3c5760b60"
+  version "11.2.0"
+  sha256 arm:   "8e354e950935b4cfbd25da71a80d18ad125ab204483ad41dd8dbb097d8f32a8e",
+         intel: "54c1df5c8384eb1fc1494b8c13df10b7474b191a7d989a5aa088a565cd96fa21"
 
   # github.com/rogeriopradoj/homebrew-cask-peazip/ was verified as official when first introduced to the cask
-  url "https://github.com/peazip/PeaZip/releases/download/#{version}/peazip-#{version}.DARWIN.#{arch}.dmg",
-      verified: "github.com/peazip/PeaZip/"
+  url "https://github.com/peazip/PeaZip/releases/download/#{version}/peazip-#{version}.DARWIN.#{arch}.dmg"
   name "PeaZip"
   desc "Free file archiver utility"
   homepage "https://peazip.github.io/"
